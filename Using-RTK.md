@@ -1,4 +1,4 @@
-Setting up an RTK system is sometimes kinda complicated, so this is every step that I would take to set up an RTK ROS system.
+Setting up an RTK system is sometimes kinda complicated, so this is every step that I would take to set up an example RTK ROS system.
 
 I'm going to assume the following hardware architecture.
 
